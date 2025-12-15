@@ -1,0 +1,4 @@
+.venv/
+amazon_signin_automation.py
+open_chrome_incognito.py
+chromedriver.exe   <-- here!
